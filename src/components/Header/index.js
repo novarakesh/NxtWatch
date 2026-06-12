@@ -129,20 +129,20 @@ const Header = ({history}) => (
                 ? 'https://assets.ccbp.in/frontend/react-js/nxt-watch-logo-dark-theme-img.png'
                 : 'https://assets.ccbp.in/frontend/react-js/nxt-watch-logo-light-theme-img.png'
             }
-            alt="website logo"
+            alt='website logo'
             onClick={() => history.push('/')}
           />
           <ActionsRow>
             <IconBtn
-              data-testid="theme"
+              data-testid='theme'
               isDark={isDarkTheme}
               onClick={toggleTheme}
             >
               {isDarkTheme ? <FaSun /> : <FaMoon />}
             </IconBtn>
             <ProfileImg
-              src="https://assets.ccbp.in/frontend/react-js/nxt-watch-profile-img.png"
-              alt="profile"
+              src='https://assets.ccbp.in/frontend/react-js/nxt-watch-profile-img.png'
+              alt='profile'
             />
             <Popup
               modal
@@ -152,7 +152,7 @@ const Header = ({history}) => (
                   Logout
                 </LogoutBtn>
               }
-              className="popup-content"
+              className='popup-content'
             >
               {close => (
                 <PopupOverlay>

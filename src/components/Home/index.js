@@ -211,13 +211,13 @@ class Home extends Component {
             <Header />
             <ContentArea>
               <Sidebar />
-              <MainContent data-testid="home" isDark={isDarkTheme}>
+              <MainContent data-testid='home' isDark={isDarkTheme}>
                 {showBanner && (
-                  <Banner data-testid="banner">
+                  <Banner data-testid='banner'>
                     <BannerLeft>
                       <BannerLogo
-                        src="https://assets.ccbp.in/frontend/react-js/nxt-watch-logo-light-theme-img.png"
-                        alt="nxt watch logo"
+                        src='https://assets.ccbp.in/frontend/react-js/nxt-watch-logo-light-theme-img.png'
+                        alt='nxt watch logo'
                       />
                       <BannerText>
                         Buy Nxt Watch Premium prepaid plans with UPI
@@ -225,7 +225,7 @@ class Home extends Component {
                       <GetItBtn>GET IT NOW</GetItBtn>
                     </BannerLeft>
                     <CloseBtn
-                      data-testid="close"
+                      data-testid='close'
                       onClick={() => this.setState({showBanner: false})}
                     >
                       <AiOutlineClose />
@@ -237,11 +237,11 @@ class Home extends Component {
                     value={searchInput}
                     onChange={e => this.setState({searchInput: e.target.value})}
                     onKeyDown={e => e.key === 'Enter' && this.onSearch()}
-                    placeholder="Search"
+                    placeholder='Search'
                     isDark={isDarkTheme}
                   />
                   <SearchBtn
-                    data-testid="searchButton"
+                    data-testid='searchButton'
                     onClick={this.onSearch}
                     isDark={isDarkTheme}
                   >
@@ -261,8 +261,8 @@ class Home extends Component {
                 {status === STATUS.success && videos.length === 0 && (
                   <NoVideosContainer>
                     <NoVideosImg
-                      src="https://assets.ccbp.in/frontend/react-js/nxt-watch-no-search-results-img.png"
-                      alt="no videos"
+                      src='https://assets.ccbp.in/frontend/react-js/nxt-watch-no-search-results-img.png'
+                      alt='no videos'
                     />
                     <NoVideosTitle isDark={isDarkTheme}>
                       No Search results found
